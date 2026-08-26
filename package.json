@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "Define an operation once, ship it as an HTTP API, a CLI, and an MCP server",
   "type": "module",
-  "packageManager": "pnpm@11.20.0",
+  "packageManager": "pnpm@11.24.0",
   "engines": {
     "node": ">=22"
   },
